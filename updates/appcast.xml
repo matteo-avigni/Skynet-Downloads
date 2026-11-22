@@ -6,11 +6,11 @@
     <description>Skynet stable updates</description>
     <language>en</language>
     <item>
-      <title>Skynet 0.1.14</title>
-      <pubDate>Mon, 16 Nov 2026 19:03:41 +00:00</pubDate>
-      <sparkle:version>0.1.14</sparkle:version>
-      <sparkle:shortVersionString>0.1.14</sparkle:shortVersionString>
-      <enclosure url="https://skynet.matteo-avigni.com/downloads/v0.1.14-89d480a/skynet-win-x64.msi" sparkle:version="0.1.14" sparkle:shortVersionString="0.1.14" length="43779844" sparkle:os="windows-x64" type="application/octet-stream" sparkle:criticalUpdate="false" sparkle:signature="w3boOuE4LNFS5EEtZdsK3n1pcLhqOSAVTq1rXsUev3KBzKR8Z0061GOoX/aNyjAMhexOT11M1SgfecmDJWN3Ag==" />
+      <title>Skynet 0.1.16</title>
+      <pubDate>Sun, 22 Nov 2026 10:24:47 +00:00</pubDate>
+      <sparkle:version>0.1.16</sparkle:version>
+      <sparkle:shortVersionString>0.1.16</sparkle:shortVersionString>
+      <enclosure url="https://skynet.matteo-avigni.com/downloads/v0.1.16-d9ba846/skynet-win-x64.msi" sparkle:version="0.1.16" sparkle:shortVersionString="0.1.16" length="43779844" sparkle:os="windows-x64" type="application/octet-stream" sparkle:criticalUpdate="false" sparkle:signature="lNsm6k1vG2N7f+HE7bv5WW8d5iYiCa7CSG5/c1IbfhM94ZXLtCokJjD6LFXK4/WXbH/z5QyvwwehIDdR2aq4Aw==" />
     </item>
   </channel>
 </rss>
