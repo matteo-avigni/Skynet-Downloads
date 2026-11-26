@@ -1,17 +1,17 @@
 {
-  "version": "0.1.16",
-  "build": "d9ba846",
-  "tag": "v0.1.16-d9ba846",
-  "sourceRevision": "d9ba8464fa074dfa496b0d209bc4aa164e4c9d71",
-  "publishedUtc": "2026-11-22T10:23:00Z",
+  "version": "0.1.17",
+  "build": "164bc3f",
+  "tag": "v0.1.17-164bc3f",
+  "sourceRevision": "164bc3fa686de784a2ce2444a537d5fe5c53acff",
+  "publishedUtc": "2026-11-26T18:48:00Z",
   "windows": {
-    "path": "https://skynet.matteo-avigni.com/downloads/v0.1.16-d9ba846/skynet-win-x64.msi",
+    "path": "https://skynet.matteo-avigni.com/downloads/v0.1.17-164bc3f/skynet-win-x64.msi",
     "signed": false
   },
   "macos": {
-    "path": "https://skynet.matteo-avigni.com/downloads/v0.1.16-d9ba846/skynet-0.1.16-macos-universal.pkg"
+    "path": "https://skynet.matteo-avigni.com/downloads/v0.1.17-164bc3f/skynet-0.1.17-macos-universal.pkg"
   },
   "linux": {
-    "path": "https://skynet.matteo-avigni.com/downloads/v0.1.16-d9ba846/skynet-0.1.16-linux-x64.deb"
+    "path": "https://skynet.matteo-avigni.com/downloads/v0.1.17-164bc3f/skynet-0.1.17-linux-x64.deb"
   }
 }
