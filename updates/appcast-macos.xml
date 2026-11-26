@@ -6,11 +6,11 @@
     <description>Skynet stable updates</description>
     <language>en</language>
     <item>
-      <title>Skynet 0.1.16</title>
-      <pubDate>Sun, 22 Nov 2026 10:24:49 +00:00</pubDate>
-      <sparkle:version>0.1.16</sparkle:version>
-      <sparkle:shortVersionString>0.1.16</sparkle:shortVersionString>
-      <enclosure url="https://skynet.matteo-avigni.com/downloads/v0.1.16-d9ba846/skynet-0.1.16-macos-universal.pkg" sparkle:version="0.1.16" sparkle:shortVersionString="0.1.16" length="100791240" sparkle:os="macos" type="application/octet-stream" sparkle:criticalUpdate="false" sparkle:signature="UWkVcyRqQY7n+8DWdzlk9UCkIvqI+J6JjwUSF6lQIjLG1TOxP6SdogWN8ubYPmJthn9xf0RF6yhnbJfI8h9/Cg==" />
+      <title>Skynet 0.1.17</title>
+      <pubDate>Thu, 26 Nov 2026 18:56:26 +00:00</pubDate>
+      <sparkle:version>0.1.17</sparkle:version>
+      <sparkle:shortVersionString>0.1.17</sparkle:shortVersionString>
+      <enclosure url="https://skynet.matteo-avigni.com/downloads/v0.1.17-164bc3f/skynet-0.1.17-macos-universal.pkg" sparkle:version="0.1.17" sparkle:shortVersionString="0.1.17" length="100859935" sparkle:os="macos" type="application/octet-stream" sparkle:criticalUpdate="false" sparkle:signature="cQucIf/4bPFu1NeErdPM/ob5LtqZ2dZdFfDYW87Q/p8tkUY4Aj9AhaRTGdRyTCIvPnHkDD7JIWjyGgnOutQvBQ==" />
     </item>
   </channel>
 </rss>
